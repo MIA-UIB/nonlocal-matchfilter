@@ -103,18 +103,25 @@ We do not redistribute them; please, download them from their original sources a
 
 All the images in the RAW datasets are expected to be `tiff` files, packed into 4 channels in RGBG format.
 They also need metadata `npy` files containing their noise profiles and ISP information to process them for visualization.
-We provide such files in the repository's Releases, alongside some pretrained network weights.
+We provide such files as a tarball in the repository's Releases.
+
+## Pretrained weights
+
+The v1.0.0 release shares pretrained network weights that encompass multiple variations of the network, including checkpoints for different neighbour combinations in the Gaussian noise setting (both single- and multi-scale), as well as the weights of the 25/15/9-neighbour network used to remove real noise in the RAW domain.
+All these weights are shared under the same MIT license as the code.
+
 
 ## Citation
 
 ```
-@misc{Sanchezbeeckman2026NonlocalMatchFilter,
-    title={Learned Nonlocal Feature Matching and Filtering for RAW Image Denoising}, 
-    author={Marco Sánchez-Beeckman and Antoni Buades},
-    year={2026},
-    eprint={2604.17453},
-    archivePrefix={arXiv},
-    primaryClass={eess.IV},
-    url={https://arxiv.org/abs/2604.17453}, 
+@article{SanchezBeeckman2027NonlocalRAW,
+    title = {Learned nonlocal feature matching and filtering for {RAW} image denoising},
+    journal = {Neural Networks},
+    volume = {206},
+    pages = {109833},
+    year = {2027},
+    issn = {0893-6080},
+    doi = {10.1016/j.neunet.2026.109833},
+    author = {Marco Sánchez-Beeckman and Antoni Buades}
 }
 ```
