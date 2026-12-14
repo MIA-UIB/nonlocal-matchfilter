@@ -8,8 +8,9 @@ authors:
     given-names: "Antoni"
     orcid: "https://orcid.org/0000-0001-9832-3358"
 title: "Learned Nonlocal Feature Matching and Filtering for RAW Image Denoising"
-doi: 10.48550/arXiv.2604.17453
+version: "1.0.0"
 date-released: "2026-04-19"
+license: "MIT"
 url: "https://github.com/MIA-UIB/nonlocal-matchfilter"
 preferred-citation:
   type: article
@@ -20,7 +21,11 @@ preferred-citation:
     - family-names: "Buades"
       given-names: "Antoni"
       orcid: "https://orcid.org/0000-0001-9832-3358"
-  title: "Learned Nonlocal Feature Matching and Filtering for RAW Image Denoising"
-  journal: "arXiv preprint arXiv:2604.17453"
-  year: 2026
-  url: "https://arxiv.org/abs/2604.17453"
+  title: "Learned nonlocal feature matching and filtering for RAW image denoising"
+  journal: "Neural Networks"
+  volume: 206
+  pages: 109833
+  year: 2027
+  issn: "0893-6080"
+  doi: "10.1016/j.neunet.2026.109833"
+  url: "https://doi.org/10.1016/j.neunet.2026.109833"
